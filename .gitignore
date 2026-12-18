@@ -1,0 +1,11 @@
+# dependencies
+node_modules/
+
+# build output
+www/
+dist/
+
+# logs & misc
+*.log
+.DS_Store
+.vscode/
