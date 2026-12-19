@@ -1,4 +1,4 @@
-// esbuild-based dev server + build — avoids rollup/rolldown native addons
+﻿// esbuild-based dev server + build · avoids rollup/rolldown native addons
 // (blocked by Windows Application Control on this PC). esbuild runs as a
 // separate executable, so it is allowed.
 import esbuild from 'esbuild'
@@ -12,11 +12,11 @@ const html = `<!doctype html>
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Abarata — Born to survive</title>
+<title>Abarata · Born to survive</title>
 <meta name="description" content="Healthy, vaccinated, one-month-old birds for the farmers of Teso, Uganda. Chicks that survive, support that stays, a market that pays." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500;1,9..144,600&family=JetBrains+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Hanken+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="./main.css" />
 </head>
 <body>
